@@ -8,14 +8,14 @@
       "from": "Gordon Career Center",
       "icon": "grant",
       "url": "https://careercenter.wesleyan.edu/channels/grant-funding/",
-      "about": "Funding for summer experiences, including unpaid or underpaid internships and research."
+      "about": "Up to $5,000 for unpaid or low-pay career-related summer work; applications open at the start of the spring semester."
     },
     {
       "name": "Career Development Grant",
       "from": "Gordon Career Center",
       "icon": "receipt",
       "url": "https://careercenter.wesleyan.edu/channels/grant-funding/",
-      "about": "Helps cover career-related costs at any point in your four years at Wesleyan."
+      "about": "Up to $500 total over your time at Wesleyan for career-related costs (does not cover internships); reviewed on a rolling basis until funds run out each semester."
     },
     {
       "name": "Career advising",
@@ -26,17 +26,38 @@
     },
     {
       "name": "New Venture Awards",
-      "from": "Patricelli Center for Entrepreneurship",
+      "from": "Patricelli Center for Social Entrepreneurship",
       "icon": "seed",
       "url": "https://www.wesleyan.edu/patricelli/grants/index.html",
-      "about": "Awards for student projects, organizations and companies, with a nonprofit and a for-profit track. The center also gives smaller grants for prototypes."
+      "about": "Grants for student projects, organizations and companies, with nonprofit and for-profit tracks plus smaller prototype grants. Co-hosted WesHack 2021 and 2024."
+    },
+    {
+      "name": "Scientific Computing and Informatics Center (SCIC)",
+      "from": "Exley 105",
+      "icon": "lambda",
+      "url": "https://www.wesleyan.edu/scic/",
+      "about": "Drop-in help with programming (Python, Java, and more), SQL, and the computing cluster."
     },
     {
       "name": "Tutoring",
       "from": "Hazel Quantitative Analysis Center",
       "icon": "pencil",
       "url": "https://www.wesleyan.edu/qac/tutoring.html",
-      "about": "Drop-in tutors for programming, SQL, MATLAB and statistical software, starting the second week of each semester."
+      "about": "Drop-in tutoring and help for data analysis and statistical computing (R, SQL, MATLAB and other software), starting the second week of each semester."
+    },
+    {
+      "name": "Math Jam",
+      "from": "Mathematics & Computer Science",
+      "icon": "pencil",
+      "url": "https://www.wesleyan.edu/academics/academic-support/",
+      "about": "Drop-in tutoring that covers the math side of intro CS courses."
+    },
+    {
+      "name": "Deans' Peer Tutoring Program",
+      "from": "Student Academic Resources",
+      "icon": "advising",
+      "url": "https://www.wesleyan.edu/sar/tutoring/request.html",
+      "about": "Free small-group tutoring from students who did well in the course."
     },
     {
       "name": "Summer Apprenticeship",

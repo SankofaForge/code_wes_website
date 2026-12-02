@@ -1,0 +1,8 @@
+{
+  "$schema": "../event.schema.json",
+  "name": "WesHack 2024",
+  "date": "2024-11-16",
+  "endDate": "2024-11-17",
+  "kind": "hackathon",
+  "summary": "A 24-hour in-person hackathon hosted by Code_Wes and co-hosted with the Patricelli Center for Social Entrepreneurship, featuring workshops with industry professionals and alumni, an MLH GitHub workshop, and a judges' fireside chat."
+}

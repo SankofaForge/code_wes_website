@@ -1,0 +1,15 @@
+{
+  "$schema": "../event.schema.json",
+  "name": "WesHack 2021",
+  "date": "2021-04-23",
+  "endDate": "2021-04-25",
+  "kind": "hackathon",
+  "place": "Virtual",
+  "summary": "A virtual hackathon under the theme \"Building Wes Through Code,\" organized by Code_Wes members and the Wesleyan CS community with co-hosting from the Patricelli Center for Social Entrepreneurship.",
+  "projects": [
+    {
+      "name": "Wes-Goldilocks",
+      "about": "First-prize winner: a meal-points tracker for Wesleyan students."
+    }
+  ]
+}

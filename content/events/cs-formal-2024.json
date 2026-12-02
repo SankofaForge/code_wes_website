@@ -1,0 +1,13 @@
+{
+  "$schema": "../event.schema.json",
+  "name": "CS Formal 2024",
+  "date": "2024-04-27",
+  "kind": "social",
+  "summary": "The first Computer Science formal night, held by the CS department in collaboration with Code_Wes, with food and refreshments.",
+  "links": [
+    {
+      "label": "Photos",
+      "url": "https://drive.google.com/drive/folders/1LayFtwrhFXkUwq1DYLZsAuLifLspSP0i?usp=sharing"
+    }
+  ]
+}

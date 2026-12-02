@@ -1,0 +1,14 @@
+{
+  "$schema": "../event.schema.json",
+  "name": "CS Formal 2026",
+  "date": "2026-05-02",
+  "kind": "social",
+  "place": "Downey Patio",
+  "summary": "Spring semester celebration organized by the Code_Wes board and sponsored by the Computer Science department, with drinks, snacks, and music before finals.",
+  "links": [
+    {
+      "label": "WesNest",
+      "url": "https://wesleyan.campuslabs.com/engage/event/12453040"
+    }
+  ]
+}

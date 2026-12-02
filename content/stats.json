@@ -1,4 +1,13 @@
 {
   "$schema": "./stats.schema.json",
-  "stats": []
+  "founded": 2020,
+  "foundedSource": "Code_Wes board planning document",
+  "stats": [
+    {
+      "label": "hackathons organized",
+      "value": 2,
+      "counts": "WesHack 2021 and WesHack 2024",
+      "source": "Code_Wes board planning document"
+    }
+  ]
 }
