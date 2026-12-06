@@ -5,11 +5,26 @@
   "endDate": "2021-04-25",
   "kind": "hackathon",
   "place": "Virtual",
-  "summary": "A virtual hackathon under the theme \"Building Wes Through Code,\" organized by Code_Wes members and the Wesleyan CS community with co-hosting from the Patricelli Center for Social Entrepreneurship.",
+  "summary": "Wesleyan's first hackathon in about five years, run online by Code_Wes members and the CS community under the theme \"Building Wes Through Code,\" with the Patricelli Center for Social Entrepreneurship as co-host. Over 40 students took part, with workshops on GitHub, HTML, CSS and Flask, and 14 teams submitted projects. The organizing team was Daniel Goldelman, Kiryl Beliauski, Phearom Duong, Ismail Leghari, Ricardo Zamora, Daniel Knopf, David Baraka, Cisco Vielma and Julia Nacario.",
+  "attendance": 40,
   "projects": [
     {
       "name": "Wes-Goldilocks",
       "about": "First-prize winner: a meal-points tracker for Wesleyan students."
+    }
+  ],
+  "photos": [
+    {
+      "src": "/events/weshack-2021-1.webp",
+      "alt": "Seven WesHack organizers on a video call, each in a WesHack-branded frame",
+      "width": 1600,
+      "height": 933
+    },
+    {
+      "src": "/events/weshack-2021-2.webp",
+      "alt": "Four people standing outdoors on campus, each holding a boxed computer monitor",
+      "width": 1600,
+      "height": 1200
     }
   ]
 }
