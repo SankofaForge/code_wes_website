@@ -9,5 +9,43 @@
       "label": "Photos",
       "url": "https://drive.google.com/drive/folders/1LayFtwrhFXkUwq1DYLZsAuLifLspSP0i?usp=sharing"
     }
+  ],
+  "photos": [
+    {
+      "src": "/events/cs-formal-2024-1.webp",
+      "alt": "A wide view of the hall with guests talking, dancers at the back and a Twister mat on the floor",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "src": "/events/cs-formal-2024-2.webp",
+      "alt": "Guests dancing in purple light with a DJ table and speaker behind them",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "src": "/events/cs-formal-2024-3.webp",
+      "alt": "Dancers in magenta light in front of a wall of framed photos",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "src": "/events/cs-formal-2024-4.webp",
+      "alt": "A close group dancing in pink light beside a speaker",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "src": "/events/cs-formal-2024-5.webp",
+      "alt": "Dancers in warm orange light under string lights, mostly seen from behind",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "src": "/events/cs-formal-2024-6.webp",
+      "alt": "Dancers in purple light beyond a table with a backpack and a water bottle",
+      "width": 1600,
+      "height": 1067
+    }
   ]
 }
