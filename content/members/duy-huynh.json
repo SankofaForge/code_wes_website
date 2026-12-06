@@ -1,7 +1,7 @@
 {
   "$schema": "../member.schema.json",
   "name": "Duy Huynh",
-  "role": "Event Planner",
+  "role": "Event Coordinator",
   "board": 2026,
   "order": 5,
   "study": "Computer Science and Economics",

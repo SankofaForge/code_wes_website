@@ -1,7 +1,7 @@
 {
   "$schema": "../member.schema.json",
   "name": "Yinka Vaughan",
-  "role": "Event Planner",
+  "role": "Event Coordinator",
   "board": 2026,
   "order": 6,
   "study": "Computer Science and Economics",
