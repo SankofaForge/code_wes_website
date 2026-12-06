@@ -2,6 +2,11 @@
   "about": "The club's history on /log, newest first. Commit messages are quoted as committed. Events in content/events/ are added to the log automatically.",
   "entries": [
     {
+      "date": "2026-05-11",
+      "title": "The constitution is updated",
+      "body": "Tamiraa Sanjaajav '27, Caroline Tracy '27 and Mohamed Abdelaal '29 amend the club's constitution. It sets out the mission, four values (collaboration, inclusion, support and curiosity) and one-year board terms, and names Professor Sonia Roberts as faculty advisor."
+    },
+    {
       "date": "2024-09-21",
       "title": "WesHack 2024",
       "body": "The 2024 hackathon gets a repo in the Code-Wes org, pointing to its website.",
@@ -61,6 +66,11 @@
       "repo": "Code_Wes_Introduction",
       "author": "danielgoldelman",
       "message": "Initial commit"
+    },
+    {
+      "date": "2020-09-05",
+      "title": "A poll for the first meeting",
+      "body": "Eleven students answer a poll within a day and a half to pick when the club should first meet. It is the oldest dated record in the club's archive. The constitution names Daniel Goldelman '23 as the founder."
     }
   ]
 }
