@@ -1,0 +1,22 @@
+{
+  "$schema": "../event.schema.json",
+  "name": "Meet and Greet",
+  "date": "2026-10-12",
+  "kind": "social",
+  "place": "Allbritton 304",
+  "summary": "The first general meeting of the 2026-27 year. The new board met returning and new members, shared plans for hackathon travel support, club-wide coding projects, member Q&As and collaborations with other clubs, and asked members what Code_Wes should do first.",
+  "photos": [
+    {
+      "src": "/events/meet-and-greet-2026-1.webp",
+      "alt": "Members and board standing together in a row at the front of a seminar room",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "src": "/events/meet-and-greet-2026-2.webp",
+      "alt": "A board member presenting a check-in slide to members seated around a long table",
+      "width": 1600,
+      "height": 1200
+    }
+  ]
+}

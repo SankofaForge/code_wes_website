@@ -1,0 +1,28 @@
+{
+  "$schema": "../event.schema.json",
+  "name": "Research Panel",
+  "date": "2026-10-19",
+  "kind": "talk",
+  "place": "Allbritton 304",
+  "summary": "Six students with research experience in Computer Science and QAC labs introduced their work, then took questions on approaching professors, time commitment, reimbursement, daily lab life and the CIS Summer Program.",
+  "photos": [
+    {
+      "src": "/events/research-panel-2026-1.webp",
+      "alt": "Students seated around a long table watching a panelist's slide on the projector",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "src": "/events/research-panel-2026-2.webp",
+      "alt": "A panelist presenting beside the projector screen while students listen",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "src": "/events/research-panel-2026-3.webp",
+      "alt": "A wide view of the seminar room during the research panel",
+      "width": 1024,
+      "height": 768
+    }
+  ]
+}

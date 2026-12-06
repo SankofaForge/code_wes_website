@@ -1,0 +1,28 @@
+{
+  "$schema": "../event.schema.json",
+  "name": "CS Internship Q&A",
+  "date": "2026-11-09",
+  "kind": "talk",
+  "place": "Allbritton 304",
+  "summary": "Board member Amna Mustafa, who interned at Amazon, and former board member Caroline Tracy, who interned at Oracle, talked through the application process and what an internship is really like, then took questions from the room. Pizza was provided.",
+  "photos": [
+    {
+      "src": "/events/internship-qa-2026-1.webp",
+      "alt": "A presenter beside a projector slide while students listen at a long table",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "src": "/events/internship-qa-2026-2.webp",
+      "alt": "Two presenters standing beside a slide about internship experiences",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "src": "/events/internship-qa-2026-3.webp",
+      "alt": "A slide of advice for applicants shown to students seated around a table",
+      "width": 1600,
+      "height": 1200
+    }
+  ]
+}

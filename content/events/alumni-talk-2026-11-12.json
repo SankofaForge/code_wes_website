@@ -1,0 +1,8 @@
+{
+  "$schema": "../event.schema.json",
+  "name": "Alumni Talk: From Wesleyan to Industry",
+  "date": "2026-11-12",
+  "kind": "talk",
+  "place": "Woodhead Lounge",
+  "summary": "Lewis Chao '24, now a software engineer at Mastercard, talked about the skills Wesleyan gave them, what they had to learn on their own, how AI is changing software engineering, and how to build a portfolio and prepare for a career in tech."
+}

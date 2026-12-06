@@ -1,0 +1,8 @@
+{
+  "$schema": "../event.schema.json",
+  "name": "Alumni Talk: Hacking Is Forever",
+  "date": "2026-10-08",
+  "kind": "talk",
+  "place": "Woodhead Lounge",
+  "summary": "A lunchtime alumni talk with the Computer Science department on being an early-career software engineer in 2026. It was the new board's first event."
+}
